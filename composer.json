@@ -73,10 +73,10 @@
         "codeception/module-cli": "^2.0.1",
         "codeception/module-phpbrowser": "^4.1",
         "friendsofphp/php-cs-fixer": "^3.95.33",
-        "phpunit/phpunit": "^11.5.58",
-        "rector/rector": "^2.9.2",
+        "phpunit/phpunit": "^13.5.1",
+        "rector/rector": "^2.9.3",
         "shipmonk/composer-dependency-analyser": "^1.8.4",
-        "vimeo/psalm": "^7.26"
+        "vimeo/psalm": "^7.27"
     },
     "autoload": {
         "psr-4": {
