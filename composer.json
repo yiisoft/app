@@ -68,15 +68,15 @@
     "require-dev": {
         "vlucas/phpdotenv": "^5.8.1",
         "codeception/c3": "^2.9",
-        "codeception/codeception": "^5.3.7",
+        "codeception/codeception": "^5.4.0",
         "codeception/module-asserts": "^3.3.0",
         "codeception/module-cli": "^2.0.1",
         "codeception/module-phpbrowser": "^4.1",
         "friendsofphp/php-cs-fixer": "^3.95.33",
-        "phpunit/phpunit": "^11.5.58",
-        "rector/rector": "^2.9.2",
+        "phpunit/phpunit": "^13.5.4",
+        "rector/rector": "^2.9.7",
         "shipmonk/composer-dependency-analyser": "^1.8.4",
-        "vimeo/psalm": "^7.26"
+        "vimeo/psalm": "^7.44"
     },
     "autoload": {
         "psr-4": {
