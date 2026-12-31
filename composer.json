@@ -59,7 +59,7 @@
         "yiisoft/router-fastroute": "^4.0.3",
         "yiisoft/session": "^3.0.3",
         "yiisoft/view": "^12.2.4",
-        "yiisoft/yii-console": "^2.4.2",
+        "yiisoft/yii-console": "^2.4.3",
         "yiisoft/yii-http": "^1.1.1",
         "yiisoft/yii-runner-console": "^2.2.1",
         "yiisoft/yii-runner-http": "^3.2.1",
